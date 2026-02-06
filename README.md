@@ -1,4 +1,13 @@
 Latihan 2
+Bandingkan Kode:
+Saat memakai textContent, browser akan menampilkan semua karakter apa adanya. Jadi meskipun user mengetik sesuatu seperti:
+<script>alert('hack')</script>
+yang muncul di halaman hanya tulisan itu saja, bukan script yang dijalankan.
+
+Berbeda dengan innerHTML yang membaca input sebagai struktur HTML, textContent tidak memberi kesempatan bagi browser untuk mengeksekusi tag atau script.
+Karena itu, tidak ada kode berbahaya yang bisa berjalan, sehingga aman dari serangan XSS.
+
+Pertanyaan Refleksi:
 1. Mengapa <img onerror> bisa menjalankan JavaScript?
 Karena onerror adalah event handler HTML. Saat gambar gagal dimuat, isi atribut tersebut dijalankan sebagai JavaScript oleh browser.
 2. Perbedaan Stored XSS dan Reflected XSS dari sisi attacker?
